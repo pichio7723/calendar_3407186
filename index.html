@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="normalize.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- menu responsive flex-->
+    <div class="main-header">
+        <div class="main-header__container">
+            <!-- logo-->
+            <div class="main-header__logo">
+                Calendario de Eventos 
+            </div>
+            <!--menu hamburguesa: toggle menu-->
+            <button class="main-header__toggle" id="menu-toggle">
+                <div class="main-header__bar"></div>
+                <div class="main-header__bar"></div>
+                <div class="main-header__bar"></div>
+            </button>
+            <!--menu principal: se muestra en breakpoints-->
+            <div class="main_nav" id="main-nav">
+                <ul class="main-nav__list">
+                    <li class="main-nav__item">
+                        <a href="#" class="main-nav__link">
+                            <img width="15px" height="15px" src="https://tse4.mm.bing.net/th/id/OIP.J-NC5zdHendWhPtlgsY0LgHaHa?cb=thfvnextfalcon2&rs=1&pid=ImgDetMain&o=7&rm=3">
+                            Buscar
+                        </a>  
+                    </li>
+                    <li class="main-nav__item">
+                        <a href="#" class="main-nav__link">
+                            <img width="15px" height="15px" src="https://tse4.mm.bing.net/th/id/OIP.l2tdBiYEYMim_t9gSeG8cwHaHa?cb=thfvnextfalcon2&rs=1&pid=ImgDetMain&o=7&rm=3"> 
+                            Ayuda
+                        </a>     
+                    </li>
+                    <li class="main-nav__item">
+                        <a href="#" class="main-nav__link">
+                            <img width="15px" height="15px" src="https://thfvnext.bing.com/th/id/R.da978da63e7ba6b9d4d91c4b53964d85?rik=HjD3Lz%2buWOlBTg&pid=ImgRaw&r=0">
+                            Menu Configuracion
+                        </a> 
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="month">
+            <h2 class="month__name">
+                June
+            </h2>
+        </div>
+        <div class="days">
+            <div class="days__item">Mon</div>
+            <div class="days__item">Tue</div>
+            <div class="days__item">wed</div>
+            <div class="days__item">Thu</div>
+            <div class="days__item">Fri</div>
+            <div class="days__item">Sat</div>
+            <div class="days__item">Sun</div>
+        </div>
+
+
+        <div class="schedule">
+            <div class="schedule__day">1</div>
+            <div class="schedule__day">2</div>
+            <div class="schedule__day">3
+                <p>Dia mundial de la bicicleta</p>
+            </div>
+            <div class="schedule__day">4</div>
+            <div class="schedule__day">5
+                <p>Dia mundial del medio ambiente</p>
+            </div>
+            <div class="schedule__day">6</div>
+            <div class="schedule__day">7</div>
+            <div class="schedule__day">8</div>
+            <div class="schedule__day">9</div>
+            <div class="schedule__day">10</div>
+            <div class="schedule__day">11</div>
+            <div class="schedule__day">12</div>
+            <div class="schedule__day">13</div>
+            <div class="schedule__day">14</div>
+            <div class="schedule__day">15
+                <p>Dia de el padre</p>
+            </div>
+            <div class="schedule__day">16</div>
+            <div class="schedule__day">17</div>
+            <div class="schedule__day">18
+                <p>Dia mundial contra la incineracion</p>
+            </div>
+            <div class="schedule__day">19</div>
+            <div class="schedule__day">20</div>
+            <div class="schedule__day">21</div>
+            <div class="schedule__day">22</div>
+            <div class="schedule__day">23</div>
+            <div class="schedule__day">24</div>
+            <div class="schedule__day">25</div>
+            <div class="schedule__day">26</div>
+            <div class="schedule__day">27</div>
+            <div class="schedule__day">28</div>
+            <div class="schedule__day">29</div>
+            <div class="schedule__day">30
+                
+            </div>
+        </div>
+    </div>
+    <script>
+
+        const menuToggle = document.getElementById('menu-toggle')
+        const mainNav = document.getElementById('main-nav')
+
+        /*  añadir el evento click y su funcionamiento */
+        menuToggle.addEventListener('click', ()=>{
+            mainNav.classList.toggle('main-nav__open')
+        })
+    </script>
+</body>
+</html>
